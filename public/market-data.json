@@ -1,12 +1,12 @@
 {
-  "_updated": "2026-12-05 — 01:28: IST",
-  "_utc": "2026-12-04T19:58:55.745Z",
+  "_updated": "2026-12-05 — 07:44: IST",
+  "_utc": "2026-12-05T02:14:53.919Z",
   "_source": "Yahoo Finance + ExchangeRate API",
   "_note": "Auto-updated via GitHub Action every 4 hours. War content updated manually.",
   "brent": {
-    "price": 91.68,
-    "change": -1.26,
-    "changePct": -1.36
+    "price": 91.44,
+    "change": -1.5,
+    "changePct": -1.61
   },
   "nifty": {
     "price": 25698.9,
