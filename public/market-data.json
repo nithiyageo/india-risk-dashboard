@@ -1,12 +1,12 @@
 {
-  "_updated": "2026-12-18 — 04:43: IST",
-  "_utc": "2026-12-17T23:13:01.835Z",
+  "_updated": "2026-12-18 — 08:26: IST",
+  "_utc": "2026-12-18T02:56:50.145Z",
   "_source": "Yahoo Finance + ExchangeRate API",
   "_note": "Auto-updated via GitHub Action every 4 hours. War content updated manually.",
   "brent": {
-    "price": 87.46,
-    "change": -0.25,
-    "changePct": -0.29
+    "price": 87.42,
+    "change": -0.29,
+    "changePct": -0.33
   },
   "nifty": {
     "price": 25660.25,
@@ -19,8 +19,8 @@
     "changePct": -1.27
   },
   "rupee": {
-    "price": 92.28,
-    "change": 0.2,
-    "changePct": 0.22
+    "price": 92.19,
+    "change": -0.09,
+    "changePct": -0.1
   }
 }
