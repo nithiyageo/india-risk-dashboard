@@ -1,6 +1,6 @@
 {
-  "_updated": "2027-01-01 — 17:25: IST",
-  "_utc": "2027-01-01T11:55:44.848Z",
+  "_updated": "2027-01-02 — 00:42: IST",
+  "_utc": "2027-01-01T19:12:53.414Z",
   "_source": "Yahoo Finance + ExchangeRate API",
   "_note": "Auto-updated via GitHub Action every 4 hours. War content updated manually.",
   "brent": {
@@ -14,9 +14,9 @@
     "changePct": 0.78
   },
   "sensex": {
-    "price": 82154.55,
-    "change": 608.15,
-    "changePct": 0.75
+    "price": 82228.83,
+    "change": 682.43,
+    "changePct": 0.84
   },
   "rupee": {
     "price": 93.56,
