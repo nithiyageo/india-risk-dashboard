@@ -1,6 +1,6 @@
 {
-  "_updated": "2027-01-02 — 06:27: IST",
-  "_utc": "2027-01-02T00:57:25.052Z",
+  "_updated": "2027-01-02 — 16:26: IST",
+  "_utc": "2027-01-02T10:56:40.661Z",
   "_source": "Yahoo Finance + ExchangeRate API",
   "_note": "Auto-updated via GitHub Action every 4 hours. War content updated manually.",
   "brent": {
@@ -19,8 +19,8 @@
     "changePct": 0.84
   },
   "rupee": {
-    "price": 93.56,
-    "change": -0.02,
+    "price": 93.55,
+    "change": -0.03,
     "changePct": -0.03
   }
 }
